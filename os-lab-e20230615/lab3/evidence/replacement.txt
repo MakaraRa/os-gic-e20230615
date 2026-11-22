@@ -1,0 +1,9 @@
+
+=== NEW FILE USING THE OLD NAME ===
+19408623 -rw-rw-r-- 2 gic-ra-makara gic-ra-makara 12 Nov 19 07:52 tiger-hard.txt
+19408623 -rw-rw-r-- 2 gic-ra-makara gic-ra-makara 12 Nov 19 07:52 tiger-saved.txt
+19411970 lrwxrwxrwx 1 gic-ra-makara gic-ra-makara  9 Nov 22 17:13 tiger-soft.txt -> tiger.txt
+19411972 -rw-rw-r-- 1 gic-ra-makara gic-ra-makara 12 Nov 22 17:21 tiger.txt
+tiger.txt: version 568
+hard: version 560
+soft: version 568

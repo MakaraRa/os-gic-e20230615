@@ -1,0 +1,25 @@
+
+=== BEFORE RENAME ===
+19408623 -rw-rw-r-- 2 gic-ra-makara gic-ra-makara 12 Nov 19 07:52 tiger-hard.txt
+19411970 lrwxrwxrwx 1 gic-ra-makara gic-ra-makara  9 Nov 22 17:13 tiger-soft.txt -> tiger.txt
+19408623 -rw-rw-r-- 2 gic-ra-makara gic-ra-makara 12 Nov 19 07:52 tiger.txt
+hard: version 560
+soft: version 560
+stored target: tiger.txt
+
+=== AFTER RENAME, BEFORE REPAIR ===
+19408623 -rw-rw-r-- 2 gic-ra-makara gic-ra-makara 12 Nov 19 07:52 tiger-hard.txt
+19408623 -rw-rw-r-- 2 gic-ra-makara gic-ra-makara 12 Nov 19 07:52 tiger-saved.txt
+19411970 lrwxrwxrwx 1 gic-ra-makara gic-ra-makara  9 Nov 22 17:13 tiger-soft.txt -> tiger.txt
+hard: version 560
+stored target: tiger.txt
+soft: cat: tiger-soft.txt: No such file or directory
+
+=== AFTER REPAIR ===
+19408623 -rw-rw-r-- 2 gic-ra-makara gic-ra-makara 12 Nov 19 07:52 tiger-hard.txt
+19408623 -rw-rw-r-- 2 gic-ra-makara gic-ra-makara 12 Nov 19 07:52 tiger-saved.txt
+19411970 lrwxrwxrwx 1 gic-ra-makara gic-ra-makara 15 Nov 22 17:21 tiger-soft.txt -> tiger-saved.txt
+stored target: tiger-saved.txt
+hard: version 560
+soft: version 560
+Decision: I used a relative path because it allows the symbolic link to work when the whole folder is moved. If I used an absolute path, the link could break because it would still point to the original location.
